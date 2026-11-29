@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-11-26T09:54:30+00:00",
+  "updatedAt": "2026-11-29T12:58:14+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-11-26T09:54:30+00:00"
+    "checkedAt": "2026-11-29T12:58:14+00:00"
   },
   "videos": [
+    {
+      "id": "mtfVT29UV8M",
+      "title": "Семь церквей",
+      "speaker": "Марковский Павел",
+      "kind": "Воскресное служение",
+      "published": "2026-11-29T06:52:02+00:00",
+      "date": "2026-11-29",
+      "thumb": "https://i.ytimg.com/vi/mtfVT29UV8M/hqdefault.jpg"
+    },
     {
       "id": "Ddl8UPDwLpg",
       "title": "Мудрость Божья и мудрость человеческая",
@@ -51,15 +60,6 @@
       "published": "2026-11-12T06:00:43+00:00",
       "date": "2026-11-12",
       "thumb": "https://i.ytimg.com/vi/sgomsf_uPWo/hqdefault.jpg"
-    },
-    {
-      "id": "lIjKuyjmrc8",
-      "title": "Держи, что имеешь",
-      "speaker": "Дмитрий Марковский",
-      "kind": "Воскресенье  служение",
-      "published": "2026-11-08T21:22:30+00:00",
-      "date": "2026-11-08",
-      "thumb": "https://i.ytimg.com/vi/lIjKuyjmrc8/hqdefault.jpg"
     }
   ]
 }
