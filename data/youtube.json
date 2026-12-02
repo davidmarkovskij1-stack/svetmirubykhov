@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-11-30T02:41:34+00:00",
+  "updatedAt": "2026-12-02T15:50:28+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-11-30T02:41:34+00:00"
+    "checkedAt": "2026-12-02T15:50:28+00:00"
   },
   "videos": [
+    {
+      "id": "iQWd0viCodo",
+      "title": "Вечернее служение",
+      "speaker": "",
+      "kind": "",
+      "published": "2026-12-02T15:27:08+00:00",
+      "date": "2026-12-02",
+      "thumb": "https://i.ytimg.com/vi/iQWd0viCodo/hqdefault.jpg"
+    },
     {
       "id": "mtfVT29UV8M",
       "title": "Семь церквей",
@@ -51,15 +60,6 @@
       "published": "2026-11-15T21:22:00+00:00",
       "date": "2026-11-15",
       "thumb": "https://i.ytimg.com/vi/lY8hYqoxwO8/hqdefault.jpg"
-    },
-    {
-      "id": "sgomsf_uPWo",
-      "title": "Не отваленный камень -Ляшко Александр | Вечернее служение",
-      "speaker": "",
-      "kind": "",
-      "published": "2026-11-12T06:00:43+00:00",
-      "date": "2026-11-12",
-      "thumb": "https://i.ytimg.com/vi/sgomsf_uPWo/hqdefault.jpg"
     }
   ]
 }
