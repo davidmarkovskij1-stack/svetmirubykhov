@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-02T15:50:28+00:00",
+  "updatedAt": "2026-12-03T17:33:27+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-02T15:50:28+00:00"
+    "checkedAt": "2026-12-03T17:33:27+00:00"
   },
   "videos": [
     {
       "id": "iQWd0viCodo",
-      "title": "Вечернее служение",
-      "speaker": "",
-      "kind": "",
-      "published": "2026-12-02T15:27:08+00:00",
+      "title": "Познание через откровение",
+      "speaker": "Дмитрий Марковский",
+      "kind": "Вечернее служение",
+      "published": "2026-12-03T05:15:38+00:00",
       "date": "2026-12-02",
       "thumb": "https://i.ytimg.com/vi/iQWd0viCodo/hqdefault.jpg"
     },
