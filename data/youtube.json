@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-03T17:33:27+00:00",
+  "updatedAt": "2026-12-06T13:17:07+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-03T17:33:27+00:00"
+    "checkedAt": "2026-12-06T13:17:07+00:00"
   },
   "videos": [
+    {
+      "id": "H9_NCAS8C9g",
+      "title": "Под защитой Святой Крови",
+      "speaker": "Марковский Павел",
+      "kind": "Воскресное служение",
+      "published": "2026-12-06T06:56:01+00:00",
+      "date": "2026-12-06",
+      "thumb": "https://i.ytimg.com/vi/H9_NCAS8C9g/hqdefault.jpg"
+    },
     {
       "id": "iQWd0viCodo",
       "title": "Познание через откровение",
@@ -51,15 +60,6 @@
       "published": "2026-11-19T05:15:25+00:00",
       "date": "2026-11-18",
       "thumb": "https://i.ytimg.com/vi/QWeHat8q20k/hqdefault.jpg"
-    },
-    {
-      "id": "lY8hYqoxwO8",
-      "title": "Сила благодарности",
-      "speaker": "Павел Марковский",
-      "kind": "Воскресное служение",
-      "published": "2026-11-15T21:22:00+00:00",
-      "date": "2026-11-15",
-      "thumb": "https://i.ytimg.com/vi/lY8hYqoxwO8/hqdefault.jpg"
     }
   ]
 }
