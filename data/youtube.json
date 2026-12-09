@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-07T02:41:21+00:00",
+  "updatedAt": "2026-12-09T23:00:34+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-07T02:41:21+00:00"
+    "checkedAt": "2026-12-09T23:00:34+00:00"
   },
   "videos": [
+    {
+      "id": "9Edb9lK2hoM",
+      "title": "Духовная война",
+      "speaker": "Александр Ляшко",
+      "kind": "Вечернее служение",
+      "published": "2026-12-09T15:16:52+00:00",
+      "date": "2026-12-09",
+      "thumb": "https://i.ytimg.com/vi/9Edb9lK2hoM/hqdefault.jpg"
+    },
     {
       "id": "H9_NCAS8C9g",
       "title": "Под защитой Святой Крови",
@@ -51,15 +60,6 @@
       "published": "2026-11-22T23:26:12+00:00",
       "date": "2026-11-22",
       "thumb": "https://i.ytimg.com/vi/E9go225_lOo/hqdefault.jpg"
-    },
-    {
-      "id": "QWeHat8q20k",
-      "title": "Сила, которой нет равных",
-      "speaker": "Марковский Дмитрий",
-      "kind": "Вечернее служение",
-      "published": "2026-11-19T05:15:25+00:00",
-      "date": "2026-11-18",
-      "thumb": "https://i.ytimg.com/vi/QWeHat8q20k/hqdefault.jpg"
     }
   ]
 }
