@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09T23:00:34+00:00",
+  "updatedAt": "2026-12-10T11:10:54+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-09T23:00:34+00:00"
+    "checkedAt": "2026-12-10T11:10:54+00:00"
   },
   "videos": [
     {
@@ -12,7 +12,7 @@
       "title": "Духовная война",
       "speaker": "Александр Ляшко",
       "kind": "Вечернее служение",
-      "published": "2026-12-09T15:16:52+00:00",
+      "published": "2026-12-10T05:37:32+00:00",
       "date": "2026-12-09",
       "thumb": "https://i.ytimg.com/vi/9Edb9lK2hoM/hqdefault.jpg"
     },
