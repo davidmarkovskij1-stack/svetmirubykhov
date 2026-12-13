@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-10T11:10:54+00:00",
+  "updatedAt": "2026-12-13T16:38:09+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-10T11:10:54+00:00"
+    "checkedAt": "2026-12-13T16:38:09+00:00"
   },
   "videos": [
+    {
+      "id": "cR9qi9Mhuvk",
+      "title": "Захария, поющий гимн",
+      "speaker": "Поревой Виктор",
+      "kind": "Воскресное служение",
+      "published": "2026-12-13T06:34:37+00:00",
+      "date": "2026-12-13",
+      "thumb": "https://i.ytimg.com/vi/cR9qi9Mhuvk/hqdefault.jpg"
+    },
     {
       "id": "9Edb9lK2hoM",
       "title": "Духовная война",
@@ -51,15 +60,6 @@
       "published": "2026-11-26T05:02:52+00:00",
       "date": "2026-11-25",
       "thumb": "https://i.ytimg.com/vi/Ddl8UPDwLpg/hqdefault.jpg"
-    },
-    {
-      "id": "E9go225_lOo",
-      "title": "Не проиграй, соревнуясь с пешими",
-      "speaker": "Лакович Юлия",
-      "kind": "Воскресное служение",
-      "published": "2026-11-22T23:26:12+00:00",
-      "date": "2026-11-22",
-      "thumb": "https://i.ytimg.com/vi/E9go225_lOo/hqdefault.jpg"
     }
   ]
 }
