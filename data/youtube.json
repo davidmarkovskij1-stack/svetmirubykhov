@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-14T06:44:59+00:00",
+  "updatedAt": "2026-12-16T19:41:38+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-14T06:44:59+00:00"
+    "checkedAt": "2026-12-16T19:41:38+00:00"
   },
   "videos": [
+    {
+      "id": "9nTdenztdqQ",
+      "title": "Семь церквей",
+      "speaker": "семь уроков - Марковский Павел",
+      "kind": "Вечернее служение",
+      "published": "2026-12-16T15:32:22+00:00",
+      "date": "2026-12-16",
+      "thumb": "https://i.ytimg.com/vi/9nTdenztdqQ/hqdefault.jpg"
+    },
     {
       "id": "cR9qi9Mhuvk",
       "title": "Захария, поющий гимн",
@@ -46,20 +55,11 @@
     {
       "id": "mtfVT29UV8M",
       "title": "Семь церквей",
-      "speaker": "Марковский Павел",
+      "speaker": "семь уроков - Марковский Павел",
       "kind": "Воскресное служение",
       "published": "2026-11-29T21:17:07+00:00",
       "date": "2026-11-29",
       "thumb": "https://i.ytimg.com/vi/mtfVT29UV8M/hqdefault.jpg"
-    },
-    {
-      "id": "Ddl8UPDwLpg",
-      "title": "Мудрость Божья и мудрость человеческая",
-      "speaker": "Иван Дидух",
-      "kind": "Вечернее служение",
-      "published": "2026-11-26T05:02:52+00:00",
-      "date": "2026-11-25",
-      "thumb": "https://i.ytimg.com/vi/Ddl8UPDwLpg/hqdefault.jpg"
     }
   ]
 }
