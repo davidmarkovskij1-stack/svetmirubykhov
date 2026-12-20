@@ -1,16 +1,25 @@
 {
-  "updatedAt": "2026-12-17T14:14:36+00:00",
+  "updatedAt": "2026-12-20T13:31:33+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-17T14:14:36+00:00"
+    "checkedAt": "2026-12-20T13:31:33+00:00"
   },
   "videos": [
     {
+      "id": "rVnpeGWpLOI",
+      "title": "Семь церквей",
+      "speaker": "семь уроков (3 часть) - Марковский Павел",
+      "kind": "Воскресное служение",
+      "published": "2026-12-20T06:56:22+00:00",
+      "date": "2026-12-20",
+      "thumb": "https://i.ytimg.com/vi/rVnpeGWpLOI/hqdefault.jpg"
+    },
+    {
       "id": "9nTdenztdqQ",
       "title": "Семь церквей",
-      "speaker": "семь уроков - Марковский Павел",
+      "speaker": "семь уроков (2 часть) - Марковский Павел",
       "kind": "Вечернее служение",
       "published": "2026-12-17T05:19:58+00:00",
       "date": "2026-12-16",
@@ -51,15 +60,6 @@
       "published": "2026-12-03T05:15:38+00:00",
       "date": "2026-12-02",
       "thumb": "https://i.ytimg.com/vi/iQWd0viCodo/hqdefault.jpg"
-    },
-    {
-      "id": "mtfVT29UV8M",
-      "title": "Семь церквей",
-      "speaker": "семь уроков - Марковский Павел",
-      "kind": "Воскресное служение",
-      "published": "2026-11-29T21:17:07+00:00",
-      "date": "2026-11-29",
-      "thumb": "https://i.ytimg.com/vi/mtfVT29UV8M/hqdefault.jpg"
     }
   ]
 }
