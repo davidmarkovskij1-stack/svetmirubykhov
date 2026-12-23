@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-20T23:58:04+00:00",
+  "updatedAt": "2026-12-23T20:43:45+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-20T23:58:04+00:00"
+    "checkedAt": "2026-12-23T20:43:45+00:00"
   },
   "videos": [
+    {
+      "id": "otZsbc7D2YM",
+      "title": "Что для меня Рождество",
+      "speaker": "Дидух Дмитрий",
+      "kind": "Вечернее служение",
+      "published": "2026-12-23T15:29:19+00:00",
+      "date": "2026-12-23",
+      "thumb": "https://i.ytimg.com/vi/otZsbc7D2YM/hqdefault.jpg"
+    },
     {
       "id": "rVnpeGWpLOI",
       "title": "Семь церквей",
@@ -51,15 +60,6 @@
       "published": "2026-12-06T21:22:47+00:00",
       "date": "2026-12-06",
       "thumb": "https://i.ytimg.com/vi/H9_NCAS8C9g/hqdefault.jpg"
-    },
-    {
-      "id": "iQWd0viCodo",
-      "title": "Познание через откровение",
-      "speaker": "Дмитрий Марковский",
-      "kind": "Вечернее служение",
-      "published": "2026-12-03T05:15:38+00:00",
-      "date": "2026-12-02",
-      "thumb": "https://i.ytimg.com/vi/iQWd0viCodo/hqdefault.jpg"
     }
   ]
 }
