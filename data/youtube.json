@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T20:43:45+00:00",
+  "updatedAt": "2026-12-24T14:28:20+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-23T20:43:45+00:00"
+    "checkedAt": "2026-12-24T14:28:20+00:00"
   },
   "videos": [
     {
@@ -12,7 +12,7 @@
       "title": "Что для меня Рождество",
       "speaker": "Дидух Дмитрий",
       "kind": "Вечернее служение",
-      "published": "2026-12-23T15:29:19+00:00",
+      "published": "2026-12-24T04:59:26+00:00",
       "date": "2026-12-23",
       "thumb": "https://i.ytimg.com/vi/otZsbc7D2YM/hqdefault.jpg"
     },
