@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-25T23:22:04+00:00",
+  "updatedAt": "2026-12-27T09:16:34+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-25T23:22:04+00:00"
+    "checkedAt": "2026-12-27T09:16:34+00:00"
   },
   "videos": [
+    {
+      "id": "j9e5raLLVaM",
+      "title": "Два праведника",
+      "speaker": "Кондратенко Богдан",
+      "kind": "Воскресное служение",
+      "published": "2026-12-27T06:55:27+00:00",
+      "date": "2026-12-27",
+      "thumb": "https://i.ytimg.com/vi/j9e5raLLVaM/hqdefault.jpg"
+    },
     {
       "id": "SKlgkVD8q2A",
       "title": "Рождественское служение",
@@ -51,15 +60,6 @@
       "published": "2026-12-13T21:35:07+00:00",
       "date": "2026-12-13",
       "thumb": "https://i.ytimg.com/vi/cR9qi9Mhuvk/hqdefault.jpg"
-    },
-    {
-      "id": "9Edb9lK2hoM",
-      "title": "Духовная война",
-      "speaker": "Александр Ляшко",
-      "kind": "Вечернее служение",
-      "published": "2026-12-10T05:37:32+00:00",
-      "date": "2026-12-09",
-      "thumb": "https://i.ytimg.com/vi/9Edb9lK2hoM/hqdefault.jpg"
     }
   ]
 }
