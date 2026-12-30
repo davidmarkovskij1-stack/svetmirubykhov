@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-28T00:18:09+00:00",
+  "updatedAt": "2026-12-30T17:26:41+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-28T00:18:09+00:00"
+    "checkedAt": "2026-12-30T17:26:41+00:00"
   },
   "videos": [
+    {
+      "id": "Dm9cnDBWBGA",
+      "title": "Сосуды в руках Бога",
+      "speaker": "Павел Марковский",
+      "kind": "Вечернее служение",
+      "published": "2026-12-30T15:01:19+00:00",
+      "date": "2026-12-30",
+      "thumb": "https://i.ytimg.com/vi/Dm9cnDBWBGA/hqdefault.jpg"
+    },
     {
       "id": "j9e5raLLVaM",
       "title": "Два праведника",
@@ -51,15 +60,6 @@
       "published": "2026-12-17T05:19:58+00:00",
       "date": "2026-12-16",
       "thumb": "https://i.ytimg.com/vi/9nTdenztdqQ/hqdefault.jpg"
-    },
-    {
-      "id": "cR9qi9Mhuvk",
-      "title": "Захария, поющий гимн",
-      "speaker": "Поревой Виктор",
-      "kind": "Воскресное служение",
-      "published": "2026-12-13T21:35:07+00:00",
-      "date": "2026-12-13",
-      "thumb": "https://i.ytimg.com/vi/cR9qi9Mhuvk/hqdefault.jpg"
     }
   ]
 }
