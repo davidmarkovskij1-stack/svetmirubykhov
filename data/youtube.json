@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-31T10:41:58+00:00",
+  "updatedAt": "2026-12-31T18:13:34+00:00",
   "live": {
     "isLive": false,
     "videoId": "",
     "title": "",
-    "checkedAt": "2026-12-31T10:41:58+00:00"
+    "checkedAt": "2026-12-31T18:13:34+00:00"
   },
   "videos": [
+    {
+      "id": "pPDSG0rCY-A",
+      "title": "Новогоднее служение",
+      "speaker": "",
+      "kind": "",
+      "published": "2026-12-31T15:34:05+00:00",
+      "date": "2026-12-31",
+      "thumb": "https://i.ytimg.com/vi/pPDSG0rCY-A/hqdefault.jpg"
+    },
     {
       "id": "Dm9cnDBWBGA",
       "title": "Сосуды в руках Бога",
@@ -51,15 +60,6 @@
       "published": "2026-12-20T21:38:19+00:00",
       "date": "2026-12-20",
       "thumb": "https://i.ytimg.com/vi/rVnpeGWpLOI/hqdefault.jpg"
-    },
-    {
-      "id": "9nTdenztdqQ",
-      "title": "Семь церквей",
-      "speaker": "семь уроков (2 часть) - Марковский Павел",
-      "kind": "Вечернее служение",
-      "published": "2026-12-17T05:19:58+00:00",
-      "date": "2026-12-16",
-      "thumb": "https://i.ytimg.com/vi/9nTdenztdqQ/hqdefault.jpg"
     }
   ]
 }
